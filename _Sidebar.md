@@ -1,6 +1,6 @@
 
+Requerimientos 
 
-* [Listado de Requerimientos](Lista_requerimientos)
 
  Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
