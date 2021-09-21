@@ -10,8 +10,7 @@ Objeto: El cliente podrá adicionar un álbumes, en este  álbum adiciona las ca
 |4°|Buscar álbumes o canciones por su nombre o artista relacionado.
 |5°|Eliminar álbumes o canciones de las listas. 
 |6°|Editar álbumes o canciones de las listas.
-|7°|Comentarios en las canciones.
-|8°|las canciones agregadas podrán ser  calificadas.
+|7°|las canciones agregadas podrán ser  calificadas.
 
 -CLIENTE: Johand Esteban Castro Rodriguez.
 
