@@ -10,5 +10,5 @@
 |RQ05| En el programa aparecerán las canciones y álbumes en una ventana cuando estás sean personalizadas es decir seleccionadas como favorito | Johan Esteban Castro Rodríguez| David Steven Rojas Santana|
 |RQ06| En el programa se podrá eliminar del listado de canciones y álbumes, una canción o un álbum  una a la vez| Johand Esteban Castro Rodríguez| David Steven Rojas Santana|
 |RQ07|En el listado de canciones y álbumes se podrá editar cualquier dato en el caso de álbumes (nombre del respectivo álbum, el año del álbum, una imagen de la portada de álbum, la lista de los artistas presentes del álbum, duración total del álbum, genero musical del álbum  cantidad de canciones del álbum) en el caso de las canciones (Nombre de la canción, Artistas, productores, colaboradores, género musical de la canción, duración de la canción, la posibilidad de marcarse como contenido favorito) y guardarlo| Johand Esteban Castro Rodríguez| David Steven Rojas Santana|
-|RQ08|En la ventana de las  canciones, se colocara una caja donde se podrá dejar cualquier comentario, este lo realizara el cliente | Johand Esteban Castro Rodríguez| David Steven Rojas Santana|
-|RQ09|En la ventana de las canciones se podrá puntuar las canciones con un numero de puntos numéricos del 1 al 10 siendo 1 muy malo y 10 excelente | Johand Esteban Castro Rodríguez| David Steven Rojas Santana|
+|RQ08|En la ventana de las canciones se podrá puntuar las canciones con un numero de puntos numéricos del 1 al 10 siendo 1 muy malo y 10 excelente | Johand Esteban Castro Rodríguez| David Steven Rojas Santana|
+
