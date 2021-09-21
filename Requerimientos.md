@@ -3,7 +3,7 @@
 
  Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------| 
-|RQ01| El programa debe tener dos usuarios, uno es el que puede agregar los álbumes canciones y el otro podrá calificar y comentar en las canciones| Johand Esteban Castro Rodríguez| David Steven Rojas Santana|  
+|RQ01| El programa va tener dos usuarios, uno es el que puede agregar los álbumes canciones y el otro podrá calificar  en las canciones; estos dos iniciar sesión en una ventana| Johand Esteban Castro Rodríguez| David Steven Rojas Santana|  
 | RQ02 | El programa tendrá una ventana donde permita ingresar el nombre del respectivo álbum, el año del álbum, una imagen de la portada de álbum, la lista de los artistas presentes del álbum, duración total del álbum, genero musical del álbum  cantidad de canciones del álbum  | Johand Esteban Castro Rodriguez| David Steven Rojas Santana|
 |RQ03|  El programa tendrá otra ventana donde se puede Añadir canciones con las siguientes características Nombre de la canción, Artistas, productores, colaboradores, género musical de la canción, duración de la canción, la posibilidad de marcarse como contenido facorito| Johand Esteban Castro Rodriguez| David Steven Rojas Santana|
 |RQ04| las canciones y álbumes deben aparecer en un listado donde se podrá seleccionar como contenido explicito  y se podrá asociar con un álbum | Johand Esteban Castro Rodríguez| David Steven Rojas Santana|
