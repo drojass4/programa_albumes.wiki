@@ -1,7 +1,7 @@
 
 [Requerimientos oficiales](https://github.com/drojass4/programa_albumes/issues/1#issue-1012615266)
 
-[https://github.com/drojass4/programa_albumes/issues/1#issue-1012615266](https://github.com/drojass4/programa_albumes/issues/1#issue-1012615266)
+
 
 
  Código| Descripción | Usuario Funcional | Desarrollador | 
