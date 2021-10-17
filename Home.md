@@ -2,4 +2,4 @@ Objeto: El cliente podrá adicionar un álbumes, en este álbum adiciona las can
 
 * [Requisitos](Requisitos)
 * [Requerimientos](requerimientos)
-* [Casosdeuso](casos de uso)
+* [CasosDeUso](Casos_De_Uso)
