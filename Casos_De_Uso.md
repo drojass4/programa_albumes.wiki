@@ -12,6 +12,6 @@ Código   | Nombre corto|	Prioridad|
 |[CU10](CU10)|	Ver álbumes           | Media  |
 |[CU11](CU11)|	Calificar canción     |	Media  |
 
-### Diagrama general de casos de uso
+## Diagrama general de casos de uso
 
-![diagrama general de los casos de uso](https://user-images.githubusercontent.com/90292965/138008093-f7f02927-05e2-4852-a287-a01a7d73fe92.PNG)
+![diagrama general de los casos de uso](https://user-images.githubusercontent.com/90292965/138008542-af29a804-05d2-4e24-adca-921106a56ada.PNG)
