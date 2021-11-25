@@ -10,7 +10,7 @@
 * [Modelo persistencia](Modelo_persistencia)
 * [Mapa de navegación](Mapa_navegacion)
 #### Construcción
-* [Url Entrega](Url)
+* [Url Entrega](Urlhttps://github.com/drojass4/programa_albumes))
 * [Resultado de ejecución de pruebas](Pruebas)
 * [Url Ajustes Pruebas](Ajustes)
 #### Implementación 
