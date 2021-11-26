@@ -11,7 +11,7 @@
 * [Mapa de navegación](Mapa_navegacion)
 #### Construcción
 * [Url Entrega]( https://github.com/drojass4/programa_albumes)
-* [Resultado de ejecución de pruebas](Pruebas)
-* [Url Ajustes Pruebas](Ajustes)
+* [Resultado de ejecución de pruebas]
+* [Url Ajustes Pruebas]
 #### Implementación 
 * [Url producción](Url_prod)
